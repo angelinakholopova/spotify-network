@@ -1,0 +1,11 @@
+# Do not commit large raw exports
+data/raw/
+__pycache__/
+.ipynb_checkpoints/
+.env
+data/raw_mb/
+data/raw_api/
+*.log
+.DS_Store
+Thumbs.db
+.venv/

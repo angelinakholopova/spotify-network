@@ -1,0 +1,8 @@
+DISPARITY BACKBONE STATS
+alpha_threshold: 0.5
+
+INPUT:  nodes=77055 edges=257252
+OUTPUT: nodes=62763 edges=164220
+
+edge_retention: 0.6384
+node_retention: 0.8145

@@ -1,0 +1,7 @@
+RAW LCC GRAPH STATS
+Nodes (N): 77055
+Edges (E): 257252
+Density: 8.66548235286386e-05
+
+Degree: min=1 median=3.0 mean=6.6771 max=563
+Strength: min=1.0000 median=8.0000 mean=48.7052 max=26137.0000

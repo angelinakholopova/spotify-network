@@ -1,0 +1,19 @@
+R (PageRank) SANITY CHECKS
+Graph: data/graphs/graph_backbone_eu_a03.graphml
+Nodes: 44416
+Edges: 89382
+
+corr(PageRank, degree):   0.885035
+corr(PageRank, strength): 0.736358
+
+Top-10 by PageRank (artist_id, pagerank, degree, strength):
+238351	1.56261454e-03	deg=336	strength=1903.0
+132084	8.08185888e-04	deg=206	strength=801.0
+254671	7.09340278e-04	deg=212	strength=782.0
+10239	6.77490715e-04	deg=171	strength=832.0
+465529	6.66803229e-04	deg=131	strength=212.0
+260278	6.36340135e-04	deg=237	strength=675.0
+444586	6.20253921e-04	deg=190	strength=566.0
+245294	6.14462651e-04	deg=110	strength=772.0
+918218	5.94342056e-04	deg=159	strength=248.0
+51840	5.52805027e-04	deg=92	strength=148.0
